@@ -1,0 +1,93 @@
+body {
+  background-color: #EEBD72;
+  font-family: "Nunito", sans-serif;
+  margin: 0;
+  padding-bottom: 20px;
+}
+
+h1 {
+  font-weight: bold;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  margin-top: 80px;
+  font-weight: 1000;
+  margin-bottom: -30px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.codex {
+  position: relative;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.codex img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 10px solid black;
+}
+
+/* Position left page */
+/* Position left page */
+#leftPage {
+  position: absolute;
+  top: 10%;
+  left: 8%;
+  width: 34%;
+  height: 65%;
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 10px;
+  text-align: left;
+  margin: 0;
+}
+
+/* Position right page */
+#rightPage {
+  position: absolute;
+  top: 10%;
+  right: 5%;
+  width: 34%;
+  height: 65%;
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 10px;
+  text-align: left;
+  margin: 0;
+}
+
+
+.controls {
+  text-align: center;
+  margin-top: 20px;
+}
+
+button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-family: "Nunito", sans-serif;
+  font-size: 16px;
+  background: #333;  /* button color */
+  color: white; 
+  border-radius: 5px;
+}
+
+#returnButton {
+  position: fixed;   /* keeps it locked in place even if you scroll */
+  top: 10px;         /* distance from the top */
+  left: 10px;        /* distance from the left */
+  padding: 8px 16px; /* size of the button */
+  border: none;
+  cursor: pointer;
+}
+
+#returnButton:hover {
+  background: #555; /* little hover effect */
+}
